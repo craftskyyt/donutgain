@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donut Gain — DonutSMP Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">DG</span><strong>Donut Gain</strong></a>
+    <nav>
+      <a class="active" href="#store">Store</a>
+      <a href="#how">How It Works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#support">Support</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" aria-label="Notifications">🔔<span class="badge">6</span></button>
+      <button class="wallet">$ <b>0.00</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="store-shell" id="store">
+      <div class="store-heading">
+        <div>
+          <p class="eyebrow">DONUT SMP STORE</p>
+          <h1>Donut <span>Demand</span></h1>
+          <p class="online">● Delivery Status: Online <b>•</b></p>
+        </div>
+        <div class="search-controls">
+          <button class="currency">● THB⌄</button>
+          <label class="search"><span>⌕</span><input id="search" placeholder="Search products..." /></label>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-filter="all">All <b>21</b></button>
+        <button class="tab" data-filter="popular">Popular <b>04</b></button>
+        <button class="tab" data-filter="money">Money <b>01</b></button>
+        <button class="tab" data-filter="items">Items <b>17</b></button>
+      </div>
+
+      <div class="carousel" id="products"></div>
+
+      <div class="product-detail">
+        <div class="detail-visual">
+          <span class="stock-tag">In stock</span>
+          <div class="coin-visual">★</div>
+          <div class="detail-name">1M Money</div>
+          <div class="slider-controls"><button>‹</button><button>›</button></div>
+        </div>
+        <aside class="purchase-panel">
+          <p class="currency-label">CURRENCY</p>
+          <div class="price-row"><strong id="price">฿2.757</strong><del>฿3.22</del><span>per million</span></div>
+          <div class="info-row"><span>Stock</span><b><i></i> 3,418 in stock</b></div>
+          <div class="info-row"><span>Delivery</span><b>How it works ↗</b></div>
+          <div class="info-row"><span>Details</span><b>Sold by the million</b></div>
+          <p class="amount-label">Amount</p>
+          <div class="presets">
+            <button>100M</button><button>250M</button><button>500M</button><button>1B</button>
+          </div>
+          <div class="stepper"><button id="minus">−</button><b><span id="amount">10</span> million</b><button id="plus">+</button></div>
+          <div class="total-row"><span>Total</span><del>฿32.32</del><strong id="total">฿27.57</strong></div>
+          <button class="cart-button" id="addCart">🛒 Add to cart</button>
+        </aside>
+      </div>
+    </section>
+
+    <div class="delivery">⚡ Fast Delivery &nbsp; | &nbsp; ♧</div>
+
+    <section class="hero" id="how">
+      <div class="hero-copy">
+        <p class="hero-status">● DonutSMP shop – look online 24/7</p>
+        <p class="mini-heading">DONUT MARKET</p>
+        <h2>Buy <span>Donut SMP<br/>Money,<br/>Spawners &<br/>Items</span><br/>Instantly</h2>
+        <p class="hero-description">Donut SMP money &amp; coins are the key to dominating the server. Buy Donut SMP money instantly and get everything you need for fast progression!</p>
+        <div class="notice">⚡ Buy Donut SMP money, coins, spawners, elytra, bases, and premium gear at the best prices with INSTANT DELIVERY! &nbsp;⚡&nbsp; Just your in-game name and email. Trusted by 31K+ players!</div>
+        <div class="hero-buttons"><button class="primary">▣ Shop Now →</button><button class="secondary">★ View Reviews</button></div>
+        <div class="rating"><strong>4.98</strong><span>★★★★★<small>From 3412 verified reviews</small></span><b>✓ TRUSTED BY<br/>31K+ PLAYERS</b></div>
+      </div>
+      <div class="hero-card-wrap">
+        <div class="floating-block block-one">▰</div><div class="floating-block block-two">▰</div>
+        <article class="hero-card">
+          <div class="sale-labels"><b>HOT VALUE</b><b>INSTANT</b></div>
+          <div class="hero-coin">★</div>
+          <h3>1M Donut SMP Money</h3>
+          <p>Changelog: Mine price 100m ! no start delivery</p>
+          <div class="hero-price"><strong>$0.93</strong><del>$1.05</del><span>-11%</span></div>
+          <small>● in stock</small>
+          <button id="heroBuy">Buy now →</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">Added 10 million to your cart</div>
+  <script src="script.js"></script>
+</body>
+</html>
